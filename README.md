@@ -8,9 +8,9 @@ The best systems rarely draw attention to themselves. Like great architecture, t
 
 I write backend and distributed systems in Java (21/25 LTS), Spring Boot and PostgreSQL with a growing pull towards what sits lower in the stack: storage engines, consensus, concurrency and how hardware actually honours the promises our abstractions make.
 
-Outside code, music and cinema keep reminding me of the same rule: what endures is defined by restraint
+Outside code, music and cinema keep reminding me of the same rule: what endures is defined by restraint.
 
-**Ostinato Rigore**
+**Ostinato Rigore.**
 
 
 
